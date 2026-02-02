@@ -1,0 +1,9 @@
+{
+  "name": "seer-sample-dev",
+  "version": "1.0.0",
+  "description": "Sample codebase for QA AI workflow testing",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/auth/login.js"
+  }
+}
